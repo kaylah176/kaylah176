@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Kayla 
 
-<!--
-**kaylah176/kaylah176** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. Applied Data Science student at USC | Graduate Research Assistant @ USC Information Sciences Institute (ISI)
 
-Here are some ideas to get you started:
+Working on deep learning, knowledge graphs, MCP integrations, and agentic AI pipelines. Previously an NSF REU researcher building a U-Net3+ CNN for tornado detection on radar data. Open to full-time entry-level roles in data science, ML engineering, and AI/software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Featured Coursework
+
+### [DSCI 552 — Machine Learning for Data Science](https://github.com/kaylah176/USC-DSCI-552)
+Applied ML for real-world problems, from classical statistical learning through deep learning.
+
+| Homework | Techniques | Dataset |
+|---|---|---|
+| KNN Classification | EDA, Classification, KNN | Vertebral Column |
+| Regression | Linear/Multiple/KNN Regression, Hypothesis Testing | Combined Cycle Power Plant |
+| Time Series Classification I | Time-domain Feature Extraction, Bootstrapping | AReM |
+| Time Series Classification II | Binary/Multiclass Classification, Logistic Regression | AReM |
+| Decision Trees | Cost-Complexity Pruning, Ridge, LASSO, Boosting | Acute Inflammations, Communities & Crime |
+| Tree-Based Methods | Random Forest, SMOTE, XGBoost | APS Failure at Scania Trucks |
+| Support Vector Machines | SVM, K-Means, Monte-Carlo Simulation | Anuran Calls (MFCCs) |
+
+**Final Project:** Transfer learning for image classification — built a 20-species bird classifier using TensorFlow, Keras, OpenCV, EfficientNetB0, and VGG16.
+
+➡️ [View the repo](https://github.com/kaylah176/USC-DSCI-552)
+
+---
+
+### [DSCI 553 — Foundations and Applications of Data Mining](https://github.com/kaylah176/DSCI553)
+Graduate-level, systems-heavy data mining course centered on mining massive datasets at scale with **Apache Spark (pySpark)**.
+
+**Core areas covered:**
+- **Distributed computing:** MapReduce, HDFS-style file systems, Spark RDDs/DataFrames
+- **Frequent pattern mining:** Apriori-style association rule mining at scale
+- **Similarity search:** Shingling, MinHashing, Locality-Sensitive Hashing (LSH)
+- **Recommender systems:** content-based & collaborative filtering, matrix factorization
+- **Graph mining:** social network analysis, PageRank-style link analysis
+- **Streaming algorithms:** Bloom filters, distinct-element counting, moment estimation
+- **Clustering at scale** and **web-scale ad-matching**
+
+Includes 6 pySpark assignments plus a final **data mining competition** project (recommendation system, built end-to-end on real large-scale data).
+
+➡️ [View the repo](https://github.com/kaylah176/DSCI553)
+
+---
+
+## Tech I work with
+`Python` `PyTorch` / `TensorFlow` `pySpark` `scikit-learn` `SQL` `Jupyter`
+
+## Let's connect
+Open to data science, ML engineering, and AI/software engineering roles across the Bay Area, LA, and NYC.
