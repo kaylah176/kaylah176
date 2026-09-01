@@ -1,7 +1,5 @@
 # Hi, I'm Kayla 
-
 M.S. Applied Data Science student at USC | Graduate Research Assistant @ USC Information Sciences Institute (ISI)
-
 Working on deep learning, knowledge graphs, MCP integrations, and agentic AI pipelines. Previously an NSF REU researcher building a U-Net3+ CNN for tornado detection on radar data. Open to full-time entry-level roles in data science, ML engineering, and AI/software engineering.
 
 ---
@@ -42,6 +40,20 @@ Graduate-level, systems-heavy data mining course centered on mining massive data
 Includes 6 pySpark assignments plus a final **data mining competition** project (recommendation system, built end-to-end on real large-scale data).
 
 ➡️ [View the repo](https://github.com/kaylah176/DSCI553)
+
+---
+
+### [Deep Learning — Neural Networks from First Principles](https://github.com/kaylah176/USC-DSCI-Deep-Learning)
+Graduate Deep Learning coursework building neural network fundamentals from scratch rather than treating frameworks as black boxes — automatic differentiation, backpropagation, CNN-based image classification, and physics-informed neural networks (PINNs).
+
+| Assignment | Techniques | Result |
+|---|---|---|
+| CNN Image Classification | Custom CNN, dropout, training/eval loops | 59% test accuracy on CIFAR-10 |
+| Automatic Differentiation | Forward/reverse-mode autodiff | Gradients verified against PyTorch autograd |
+| Neural Network from Scratch | Manual backprop, L2 regularization | Gradient checks matched analytical derivations |
+| Physics-Informed Neural Networks | PINN, boundary + PDE residual loss | Absolute error 1e-4–5e-3 vs. analytic solution |
+
+➡️ [View the repo](https://github.com/kaylah176/USC-DSCI-Deep-Learning)
 
 ---
 
